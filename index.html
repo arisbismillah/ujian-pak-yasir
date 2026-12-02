@@ -1,11 +1,10 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#071426">
-<title>TKJ SMK | Digital Learning Portal</title>
+<title>TKJ SMK BANJAR ASRI | Digital Learning Portal</title>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -63,18 +62,16 @@ header {
   display:flex;
   align-items:center;
   gap:12px;
-  font-size:20px;
+  font-size:18px;
   font-weight:800;
   color:var(--cyan);
 }
-.logo-icon {
+.logo-img {
   width:42px;
   height:42px;
-  display:grid;
-  place-items:center;
+  object-fit:cover;
   border-radius:13px;
-  background:linear-gradient(135deg,#38d9f5,#0879b7);
-  color:#061729;
+  border:1px solid #38d9f533;
 }
 nav { display:flex; align-items:center; flex-wrap:wrap; gap:20px; }
 nav a { font-size:12px; font-weight:700; color:#c4d7e7; }
@@ -89,12 +86,29 @@ nav a:hover { color:var(--cyan); }
     linear-gradient(120deg,#071426,#0b2945 65%,#0b4260);
 }
 .hero-content { position:relative; z-index:1; max-width:750px; }
+
+.hero-top-logo {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+.hero-top-logo img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 24px;
+  border: 2px solid var(--cyan);
+  box-shadow: 0 10px 30px rgba(56, 217, 245, 0.3);
+  background: var(--surface);
+}
+
 .hero-label {
   color:var(--cyan);
   font-size:11px;
   font-weight:800;
   letter-spacing:2px;
   margin-bottom:22px;
+  text-align: center;
 }
 .hero h1 {
   font-size:clamp(38px,6vw,66px);
@@ -102,10 +116,11 @@ nav a:hover { color:var(--cyan); }
   line-height:1.16;
   letter-spacing:-2px;
   margin-bottom:22px;
+  text-align: center;
 }
 .hero h1 span { color:var(--cyan); }
-.hero p { color:#b8cddd; max-width:620px; font-size:14px; line-height:2; }
-.hero-actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:30px; }
+.hero p { color:#b8cddd; max-width:620px; font-size:14px; line-height:2; margin: 0 auto; text-align: center; }
+.hero-actions { display:flex; flex-wrap:wrap; justify-content: center; gap:12px; margin-top:30px; }
 
 .btn-primary,.btn-outline {
   display:inline-flex;
@@ -322,8 +337,8 @@ footer strong { color:var(--cyan); font-size:14px; }
 <header id="siteHeader">
   <div class="container navbar">
     <a href="#beranda" class="logo">
-      <div class="logo-icon"><i class="fa-solid fa-network-wired"></i></div>
-      TKJ SMK
+      <img src="IMG-20261202-WA0024.jpg" alt="Logo TKJ SMK Banjar Asri" class="logo-img">
+      TKJ SMK BANJAR ASRI
     </a>
     <nav>
       <a href="#beranda">Beranda</a>
@@ -340,9 +355,12 @@ footer strong { color:var(--cyan); font-size:14px; }
 
 <div class="hero" id="beranda">
   <div class="container hero-content">
-    <div class="hero-label"><i class="fa-solid fa-circle-nodes"></i> PORTAL DIGITAL PEMBELAJARAN SMK</div>
+    <div class="hero-top-logo">
+      <img src="IMG-20261202-WA0024.jpg" alt="Logo TKJ SMK Banjar Asri Besar">
+    </div>
+    <div class="hero-label"><i class="fa-solid fa-circle-nodes"></i> PORTAL DIGITAL PEMBELAJARAN SMK BANJAR ASRI</div>
     <h1>Membangun Generasi<br>Teknologi <span>Masa Depan.</span></h1>
-    <p>Selamat datang di Portal Digital Teknik Komputer dan Jaringan. Tempat untuk mengenal teknologi, mempelajari jaringan komputer, mengembangkan keterampilan digital, dan membangun masa depan.</p>
+    <p>Selamat datang di Portal Digital Teknik Komputer dan Jaringan SMK Banjar Asri. Tempat untuk mengenal teknologi, mempelajari jaringan komputer, mengembangkan keterampilan digital, dan membangun masa depan.</p>
     <div class="hero-actions">
       <a href="#akses" class="btn-primary"><i class="fa-solid fa-arrow-right-to-bracket"></i> Masuk Portal</a>
       <a href="#pelajaran" class="btn-outline"><i class="fa-solid fa-book-open"></i> Jelajahi Materi</a>
@@ -365,8 +383,8 @@ footer strong { color:var(--cyan); font-size:14px; }
     </div>
     <div class="card">
       <div class="card-icon"><i class="fa-solid fa-graduation-cap"></i></div>
-      <h3>Teknik Komputer dan Jaringan</h3>
-      <p>Teknik Komputer dan Jaringan (TKJ) merupakan kompetensi keahlian di Sekolah Menengah Kejuruan yang mempelajari teknologi komputer, perangkat keras, perangkat lunak, jaringan komputer, administrasi server, serta keamanan jaringan.<br><br>Siswa TKJ dibekali kemampuan teori dan praktik agar mampu merakit komputer, membangun jaringan, mengelola server, melakukan troubleshooting, dan mengembangkan teknologi informasi.</p>
+      <h3>Teknik Komputer dan Jaringan SMK Banjar Asri</h3>
+      <p>Teknik Komputer dan Jaringan (TKJ) di SMK Banjar Asri merupakan kompetensi keahlian yang mempelajari teknologi komputer, perangkat keras, perangkat lunak, jaringan komputer, administrasi server, serta keamanan jaringan.<br><br>Siswa TKJ dibekali kemampuan teori dan praktik agar mampu merakit komputer, membangun jaringan, mengelola server, melakukan troubleshooting, dan mengembangkan teknologi informasi.</p>
     </div>
   </div>
 </section>
@@ -530,9 +548,9 @@ footer strong { color:var(--cyan); font-size:14px; }
 </section>
 
 <footer>
-  <p><strong>TKJ SMK | Digital Learning Portal</strong></p>
+  <p><strong>TKJ SMK BANJAR ASRI | Digital Learning Portal</strong></p>
   <p>Platform Informasi dan Pembelajaran Teknik Komputer dan Jaringan</p>
-  <p style="margin-top:12px">© 2026 TKJ SMK. All Rights Reserved.</p>
+  <p style="margin-top:12px">© 2026 TKJ SMK Banjar Asri. All Rights Reserved.</p>
 </footer>
 
 <script>
@@ -833,7 +851,7 @@ async function addLearning(event) {
   }
 }
 
-// HAPUS PEMBELAJARAN - UUID DIPERTAHANKAN SEBAGAI TEKS
+// HAPUS PEMBELAJARAN
 async function deleteLearning(id) {
   if (currentProfile?.role !== "guru") {
     alert("Akses ditolak.");
@@ -919,7 +937,7 @@ async function addContent(event) {
   }
 }
 
-// HAPUS KONTEN ADMIN - UUID DIPERTAHANKAN SEBAGAI TEKS
+// HAPUS KONTEN ADMIN
 async function deleteContent(id) {
   if (currentProfile?.role !== "admin") {
     alert("Akses ditolak.");
